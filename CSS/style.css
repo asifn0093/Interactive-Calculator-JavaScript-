@@ -1,0 +1,14 @@
+body {
+  background-color: #1f2933;
+}
+
+.calculator {
+  background-color: #e5e7eb;
+  width: 320px;
+}
+
+#display {
+  height: 60px;
+  font-size: 1.6rem;
+  background-color: #ffffff;
+}
